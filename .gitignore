@@ -1,0 +1,12 @@
+# Project 2 .gitignore — ignore by file size/role, never by data extension.
+# (The old M1L4 slide wrongly ignored *.fa/*.fasta/*.gtf/*.bed/*.vcf —
+# exactly the course's own teaching data formats. This file does NOT do that.)
+*.fastq.gz
+*.fq.gz
+*.bam
+*.sam
+.env
+*.pem
+.ssh/
+__pycache__/
+*.pyc
